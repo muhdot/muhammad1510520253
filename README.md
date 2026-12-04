@@ -31,7 +31,7 @@ I was Born On 22nd Of November 1997. I am a mobile developer with strong passion
 <br/>
 <br/>
 
-<a href="https://github.com/muhammad1510520253">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=muhammad1510520253&theme=dark&show_icons=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammad1510520253&theme=dark&layout=compact" />
+<a href="https://github.com/muhdot">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=muhdot&theme=dark&show_icons=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhdot&theme=dark&layout=compact" />
 </a>
